@@ -160,13 +160,16 @@
 .crm-pedido-numero { color: #b71e24; font-size: .72rem; font-weight: 600; }
 .crm-pedido-nombre { margin: 0; font-size: 1.14rem; font-weight: 700; overflow-wrap: anywhere; }
 .crm-pedido-meta { color: #5f7082; font-size: .72rem; }
+.crm-pedido-destino { display: flex; align-items: center; gap: .45rem; }
+.crm-pedido-destino img { width: 36px; height: 27px; object-fit: contain; }
 
 .crm-pedido-kpis, .crm-pedido-bloques, .crm-pedido-cantidades {
   display: grid;
   gap: .55rem;
   margin-top: .75rem;
 }
-.crm-pedido-kpis, .crm-pedido-bloques { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.crm-pedido-kpis { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.crm-pedido-bloques { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .crm-pedido-cantidades { grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: .35rem; }
 .crm-pedido-kpis .crm-pedido-metrica, .crm-pedido-metrica {
   position: relative;
