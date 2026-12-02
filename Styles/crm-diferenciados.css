@@ -257,3 +257,18 @@
 @media (max-width: 650px) {
   .crm-pedido-kpis, .crm-pedido-bloques, .crm-pedido-cantidades { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Tipografía y cajas de valor del detalle */
+.crm-pedido-detalle,
+.crm-pedido-detalle .form-control,
+.crm-pedido-detalle .selectize-input input { text-transform: uppercase; }
+.crm-pedido-bloques { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.crm-pedido-bloques h6 > i { margin-right: .3rem; }
+.crm-pedido-caja { min-width: 0; height: 100%; }
+.crm-pedido-caja .rmcv-title { overflow-wrap: anywhere; }
+@media (max-width: 1050px) {
+  .crm-pedido-bloques { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+  .crm-pedido-bloques { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
