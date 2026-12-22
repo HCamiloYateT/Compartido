@@ -2413,7 +2413,6 @@ p,
 .cot-resumen-modal .cot-resumen-tabla td {
   padding: 4px 5px;
 }
-/* FIN Styles/application.css */
 
 /* Gestión de terceros ---- */
 .documentos-main {
@@ -2449,3 +2448,4 @@ p,
     min-height: auto;
   }
 }
+/* FIN Styles/application.css */
