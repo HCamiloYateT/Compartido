@@ -1,4 +1,8 @@
 /* Layout de PlantillaBs4Dash; los componentes se heredan de style.css. */
+/* Marca: el logo enlaza al portal y el título es texto; 44px queda centrado con el sidebar colapsado. */
+.brand-link.template-brand {display:flex;align-items:center!important;min-height:calc(3.5rem + 1px);padding:0 .5rem;}
+.template-brand img {display:block;width:44px;height:44px;margin:0 8px 0 7px;}
+.template-brand .brand-text {padding:0;color:#202428;font-size:1rem;font-weight:600;}
 .template-user {display:flex;align-items:center;gap:8px;padding:8px 12px;white-space:nowrap;}
 .template-user #groups {display:inline-flex;align-items:center;gap:4px;}
 .template-user-identidad {color:#999;font-size:75%;font-weight:600;}
@@ -11,7 +15,11 @@
 .main-header .navbar-right > li > .nav-link {justify-content:center;min-width:40px;min-height:40px;padding:0;}
 .control-sidebar .tab-content {padding:0!important;}
 .template-main {padding:18px 0 60px;}
-.template-main h1 {font-size:26px;font-weight:600;}
+.template-main h1 {font-family:inherit;font-size:26px;font-weight:600;}
+/* El orden inverso respeta el HTML de bs4DashFooter, que escribe primero el lado derecho. */
+.main-footer {display:flex;flex-direction:row-reverse;align-items:center;padding:4px 1rem;}
+.main-footer .app-badge {margin-right:auto;}
+.main-footer img {display:block;}
 .template-programmatic-panel {position:relative;min-height:230px;margin-top:12px;padding:16px;}
 @media(max-width:850px) {.main-header.navbar {flex-wrap:wrap;row-gap:.3rem;}
  .control-sidebar {max-width:100vw;}}
