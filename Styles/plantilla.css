@@ -15,7 +15,9 @@
 .main-header .navbar-right > li > .nav-link {justify-content:center;min-width:40px;min-height:40px;padding:0;}
 .control-sidebar .tab-content {padding:0!important;}
 .template-main {padding:18px 0 60px;}
-.template-main h1 {font-family:inherit;font-size:26px;font-weight:600;}
+/* Los títulos usan la letra de la app: style.css les asigna una fuente que ninguna app carga. */
+:is(.template-main,.modal) :is(h1,h2,h3,h4,h5,h6,.card-title,.box-title) {font-family:inherit;}
+.template-main h1 {font-size:26px;font-weight:600;}
 /* El orden inverso respeta el HTML de bs4DashFooter, que escribe primero el lado derecho. */
 .main-footer {display:flex;flex-direction:row-reverse;align-items:center;padding:4px 1rem;}
 .main-footer .app-badge {margin-right:auto;}
