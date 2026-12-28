@@ -37,15 +37,21 @@
 
 .crm-pedido-bloques.crm-lotes-etapas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .crm-pedido-bloques.crm-logistica-bloques { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.crm-pedido-kpis + .rsh-detail-columns,
+.crm-mercado-dimensiones { margin-top: 10px; }
+
 .crm-logistica-ruta {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
   align-items: center;
   gap: .75rem;
   border-top: 1px solid #dfe3e8;
-  margin: .65rem 0;
+  width: 100%;
+  max-width: 740px;
+  margin: .65rem auto;
   padding: .75rem 0;
 }
+.crm-logistica-ruta > :last-child { justify-self: end; }
 .crm-logistica-buque { position: relative; text-align: center; }
 .crm-logistica-buque::before {
   content: "";
@@ -69,5 +75,6 @@
 @media (max-width: 620px) {
   .crm-pedido-bloques.crm-lotes-etapas,
   .crm-pedido-bloques.crm-logistica-bloques,
-  .crm-logistica-ruta { grid-template-columns: minmax(0, 1fr); }
+  .crm-logistica-ruta { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .crm-logistica-ruta > :last-child { justify-self: center; }
 }
