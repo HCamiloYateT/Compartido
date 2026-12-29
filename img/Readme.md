@@ -6,6 +6,7 @@ Esta carpeta concentra recursos gráficos reutilizables por múltiples aplicacio
 
 - `logo.png`: versión principal del logo.
 - `logo2.png`: variante alternativa del logo.
+- [Preloaders](preloaders/): 15 animaciones en WebP y GIF a 128, 256 y 512 px.
 
 ## Recomendaciones de uso
 
